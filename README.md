@@ -26,20 +26,12 @@ repository for our SWE term project
 
 ## How to run the project:
 1. Clone / download the repository
-   1. open and update public/.env file with your details for the [requirements](#requirements)
-      1. **note** this file may only be viewable with an IDE 
+   1. Create a `.env` file in the project root and add your credentials for the [requirements](#requirements). Keep this file private; it is excluded from Git.
    2. make sure you have your MySQL server running
 2. Open the terminal and navigate to the project directory
 3. Run the following command:
     ```
-    http-server 
+    npm start
     ```
-4. Open the browser and navigate to the following URL from running the previous command. 
- <br>Example:
-    ``` 
-    Available on:
-      http://127.0.0.1:8080
-      http://10.74.25.151:8080
-      Hit CTRL-C to stop the server
-      ```
+4. Open `http://localhost:3000` in your browser.
 5. Enjoy the project!
